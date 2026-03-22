@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "smart-code-agent": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "smart-code-agent"]
+    }
+  }
+}
